@@ -1,3 +1,7 @@
+## v5.356
+- Change: Update linuxserver/sonarr:4.0.20 Docker digest to 5c94377 (#1120)
+
+
 ## v5.355
 - Change: Update linuxserver/sabnzbd:5.1.3 Docker digest to cc7abee (#1118)
 
