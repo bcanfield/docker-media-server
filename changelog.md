@@ -1,3 +1,7 @@
+## v5.357
+- Change: Update linuxserver/bazarr:1.6.2 Docker digest to 0cefde3 (#1121)
+
+
 ## v5.356
 - Change: Update linuxserver/sonarr:4.0.20 Docker digest to 5c94377 (#1120)
 
