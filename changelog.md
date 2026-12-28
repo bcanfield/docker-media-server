@@ -1,3 +1,7 @@
+## v5.358
+- Change: Update linuxserver/sabnzbd:5.1.3 Docker digest to b41d0e9 (#1122)
+
+
 ## v5.357
 - Change: Update linuxserver/bazarr:1.6.2 Docker digest to 0cefde3 (#1121)
 
