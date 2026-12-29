@@ -1,3 +1,7 @@
+## v5.360
+- Change: Update linuxserver/bazarr Docker tag to v1.6.3 (#1124)
+
+
 ## v5.359
 - Change: Update linuxserver/sonarr:4.0.20 Docker digest to d6bac2b (#1123)
 
