@@ -1,3 +1,7 @@
+## v5.359
+- Change: Update linuxserver/sonarr:4.0.20 Docker digest to d6bac2b (#1123)
+
+
 ## v5.358
 - Change: Update linuxserver/sabnzbd:5.1.3 Docker digest to b41d0e9 (#1122)
 
