@@ -1,3 +1,7 @@
+## v5.361
+- Change: Update louislam/uptime-kuma Docker tag to v2.5.13 (#1125)
+
+
 ## v5.360
 - Change: Update linuxserver/bazarr Docker tag to v1.6.3 (#1124)
 
