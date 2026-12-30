@@ -1,3 +1,7 @@
+## v5.362
+- Change: Update linuxserver/bazarr:1.6.3 Docker digest to 492fc71 (#1129)
+
+
 ## v5.361
 - Change: Update louislam/uptime-kuma Docker tag to v2.5.13 (#1125)
 
