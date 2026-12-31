@@ -225,7 +225,7 @@ services:
     container_name: cloudflared
     mem_limit: 256m
     stop_grace_period: 30s
-    image: cloudflare/cloudflared:2026.11.2@sha256:55c7e3e8d89d5e8d20b75a82f3602cbf98e06db406e73e282073cfdc5a9a3af6
+    image: cloudflare/cloudflared:2026.12.2@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
     restart: unless-stopped
     # Opt-in. An empty TUNNEL_TOKEN does not make cloudflared sit idle — it
     # exits immediately and `restart: unless-stopped` turns that into a crash
