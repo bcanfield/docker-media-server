@@ -1,3 +1,7 @@
+## v5.364
+- Change: Update cloudflare/cloudflared Docker tag to v2026.12.2 (#1126)
+
+
 ## v5.363
 - Change: Update louislam/uptime-kuma Docker tag to v2.5.14 (#1130)
 
