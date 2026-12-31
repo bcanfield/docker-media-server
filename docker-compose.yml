@@ -101,7 +101,7 @@ services:
       - ${MEDIA_ROOT}/complete/tv:/tv
   # https://docs.linuxserver.io/images/docker-sabnzbd/
   sabnzbd:
-    image: linuxserver/sabnzbd:5.1.3@sha256:b41d0e9402e150fe9f913cb5a69888655df6722444a4dd9fbfe44f60c24db077
+    image: linuxserver/sabnzbd:5.2.1@sha256:dfadf85afbfbc13e93454e6f281cfdfc0ede61f91430274c095d35905862466b
     healthcheck:
       test: ["CMD-SHELL", "curl -fsS 'http://localhost:8080/sabnzbd/api?mode=version' || exit 1"]
       interval: 30s
