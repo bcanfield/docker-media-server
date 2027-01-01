@@ -1,3 +1,7 @@
+## v5.366
+- Change: Update tailscale/tailscale Docker tag to v1.106.6 (#1128)
+
+
 ## v5.365
 - Change: Update linuxserver/sabnzbd Docker tag to v5.2.1 (#1127)
 
