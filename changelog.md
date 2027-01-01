@@ -1,3 +1,7 @@
+## v5.365
+- Change: Update linuxserver/sabnzbd Docker tag to v5.2.1 (#1127)
+
+
 ## v5.364
 - Change: Update cloudflare/cloudflared Docker tag to v2026.12.2 (#1126)
 
