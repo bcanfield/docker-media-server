@@ -1,3 +1,7 @@
+## v5.367
+- Change: Update linuxserver/bazarr:1.6.3 Docker digest to 8407a42 (#1131)
+
+
 ## v5.366
 - Change: Update tailscale/tailscale Docker tag to v1.106.6 (#1128)
 
