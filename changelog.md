@@ -1,3 +1,7 @@
+## v5.368
+- Change: Update linuxserver/sonarr:4.0.20 Docker digest to ef73b1d (#1132)
+
+
 ## v5.367
 - Change: Update linuxserver/bazarr:1.6.3 Docker digest to 8407a42 (#1131)
 
