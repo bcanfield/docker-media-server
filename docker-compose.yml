@@ -150,7 +150,7 @@ services:
       start_period: 90s
     mem_limit: 768m
     stop_grace_period: 30s
-    image: linuxserver/prowlarr:2.7.0-nightly@sha256:fe653acffa654a661c37754f9bea7314bb3c98711c9c71ab256242e6b5080ec2
+    image: linuxserver/prowlarr:3.3.0-nightly@sha256:4950b18f57bfd9b659412e17fd46720c120c17bf082d5a41e17c463fc9237e3f
     restart: unless-stopped
     environment:
       - PUID=${PUID}
